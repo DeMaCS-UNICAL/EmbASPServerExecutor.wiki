@@ -2,7 +2,7 @@
 
 ## WebSocket
 
-The ASPServerExecutor waits until the  _LoIDE_ Node web Server opens a communication canal to send the data.
+The ASPServerExecutor waits until the  _LoIDE_ Node web server opens a communication canal to send the data.
 
 When the ASPServerExecutor opens the connection, send to the web Server the text _“Running”_ to indicate that it will process the data and that the connection has been successful.
 
