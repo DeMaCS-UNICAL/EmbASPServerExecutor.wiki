@@ -2,10 +2,12 @@
 
 ## WebSocket
 
-The EmbASPServerExecutor waits until the  _LoIDE_ Node web server opens a communication canal to send the data.
-
-When the EmbASPServerExecutor opens the connection, sends the text _“Running”_ to the web Server, to indicate that it will process the data and that the connection has been successful.
-
-It processes the data with DLV or CLingo solver, based on the request, and sends them to the web server who is waiting for a response.
-
-The data, goes up again until the Gui that will show them on the right container.
+ws://localhost:8080/EmbASPServerExecutor/**home** -> Executes the program     
+### Example value 
+`{ "language": "asp", "engine": "dlv", "option": [ { "name": "-silent" } ], "program": [ "test(1)." ] }`
+### Parameter content type
+_application/json_      
+### Responses
+| Code | Description | Example response |
+| ------ | ----- | ----- |
+| success | Program executed with its options | `{ "model": "{test(1)}\n", "error": "" }` |
