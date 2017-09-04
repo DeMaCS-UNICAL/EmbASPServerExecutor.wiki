@@ -10,4 +10,4 @@ _application/json_
 ### Responses
 | Code | Description | Example response |
 | ------ | ----- | ----- |
-| success | Program executed with its options | `{ "model": "{test(1)}\n", "error": "" }` |
+| _success_ | Program executed with its options | `{ "model": "{test(1)}\n", "error": "" }` |
