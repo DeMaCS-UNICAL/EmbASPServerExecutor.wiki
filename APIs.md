@@ -4,7 +4,7 @@
 
 ws://localhost:8080/EmbASPServerExecutor/**home** -> Executes the program     
 ### Example value 
-```json
+```javascript
 {
     "language": "asp",
     "engine": "dlv",
