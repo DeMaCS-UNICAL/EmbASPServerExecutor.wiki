@@ -2,7 +2,10 @@
 
 ## WebSocket
 
-ws://localhost:8080/EmbASPServerExecutor/**home** -> Executes the program     
+`ws://hostname/EmbASPServerExecutor/home`     
+
+Execute the **program** in "_program_" with the **option** in "_name_" and the specific **solver** in "_language_" and "_engine_"
+   
 ### Example value 
 ```javascript
 {
@@ -16,6 +19,43 @@ ws://localhost:8080/EmbASPServerExecutor/**home** -> Executes the program
   "program": [
     "test(1)."
   ]
+}
+```
+
+### Json Schema
+```javascript
+{
+  "definitions": "API's schema",
+  "type": "object",
+  "properties": {
+    "engine": {
+      "default": "dlv",
+      "description": "The engine to run the program",
+      "type": "string"
+    },
+    "language": {
+      "default": "asp",
+      "description": "The language to run the program",
+      "type": "string"
+    },
+    "option": {
+          "name": {
+            "default": "",
+            "description": "The options of the solver",
+            "type": "string"
+          }
+      "type": "array"
+    },
+    "program": {
+      "items": {
+        "default": "",
+        "description": "The program to be executed",
+        "type": "string"
+      },
+      "type": "array"
+    }
+  }
+ "required": ["engine", "language", "program"]
 }
 ```
 ### Parameter content type
