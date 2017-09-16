@@ -47,14 +47,12 @@ Execute the **program** in "_program_" with the **option** in "_name_" and the s
       "type": "array"
     },
     "program": {
-      "items": {
         "default": "",
         "description": "The program to be executed",
         "type": "string"
-      },
       "type": "array"
     }
-  }
+  },
  "required": ["engine", "language", "program"]
 }
 ```
