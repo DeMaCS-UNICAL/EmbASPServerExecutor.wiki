@@ -4,7 +4,14 @@
 
 ws://localhost:8080/EmbASPServerExecutor/**home** -> Executes the program     
 ### Example value 
-`{ "language": "asp", "engine": "dlv", "option": [ { "name": "-silent" } ], "program": [ "test(1)." ] }`
+```json{
+    "language": "asp",
+    "engine": "dlv",
+    "option": [{
+        "name": "-silent"
+    }],
+    "program": ["test(1)."]
+}```
 ### Parameter content type
 _application/json_      
 ### Responses
