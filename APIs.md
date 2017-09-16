@@ -64,3 +64,4 @@ _application/json_
 | Code | Description | Example response |
 | ------ | ----- | ----- |
 | _success_ | Program executed with its options | `{ "model": "{test(1)}\n", "error": "" }` |
+| _failure_ | Program executed with an error | `{ "model": "", "error": "Sorry, there is an error"}` |
