@@ -62,4 +62,4 @@ _application/json_
 | Code | Description | Example response |
 | ------ | ----- | ----- |
 | _success_ | Program executed successfully by the solver using the option specified by the user | `{ "model": "{test(1)}\n", "error": "" }` |
-| _failure_ | If there was an error while processing a program | `{ "model": "", "error": "Sorry, there is an error"}` |
+| _failure_ | If there was an error while processing a program | `{ "model": "", "error": "syntax error"}` |
